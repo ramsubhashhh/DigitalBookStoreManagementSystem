@@ -1,0 +1,24 @@
+/* reviewcard.css — Responsive ReviewCard */
+
+.review-card {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: clamp(12px, 2vw, 16px);
+  margin-bottom: 12px;
+}
+
+.review-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.review-card-author { color: #2c3e50; font-weight: 700; font-size: 14px; }
+.review-card-date   { color: #999; font-size: 12px; }
+.review-card-stars  { color: #f39c12; font-size: 16px; margin-bottom: 6px; }
+.review-card-rating-label { color: #666; font-size: 13px; margin-left: 8px; }
+.review-card-comment { color: #555; line-height: 1.6; font-size: clamp(13px, 2vw, 14px); }
